@@ -17,6 +17,15 @@
       },
       "description": "LARTs clod into making less cracked edits to perl code",
       "version": "0.23.0"
+    },
+    {
+      "name": "perldoc",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Troglodyne-Internet-Widgets/perldoc-mcp.git"
+      },
+      "description": "An MCP server that gives agents the POD of every CPAN distribution, a darkpan and core perl",
+      "version": "0.1.0"
     }
   ]
 }
